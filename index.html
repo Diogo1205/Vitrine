@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vitrine TechStore</title>
+
+    <link rel="stylesheet" href="vitrine.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container">
+            <h1>TechTudo</h1>
+            <p>Produtos tecnológicos de alto nível</p>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="filtros container">
+            <h2>Encontre seu produto</h2>
+
+            <label for="filtroCategoria">Filtrar por categoria:  </label>
+
+            <select id="filtroCategoria">
+                <option value="todos">Todos os produtos</option>
+
+                <option value="Celulares">Celulares</option>
+
+                <option value="Notebooks">Notebooks</option>
+
+                <option value="Acessórios">Acessórios</option>
+
+                <option value="Áudio">Áudio</option>
+
+            </select>
+
+        </section>
+
+        <section class="vitrine container">
+            <div id="listaProdutos" class="lista-produtos">
+                
+                
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2026 TechStore. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="atv_vitrine.js"></script>
+</body>
+</html>
